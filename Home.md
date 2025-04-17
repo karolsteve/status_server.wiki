@@ -1,3 +1,1 @@
 Welcome to the status_server wiki!
-
-starak-proj-tara7Uutx3vqhPkNoPsTpsQ3VxTS7LgjF6TR6e8dhoXvvQMqdJArsAJF6CcLI_7zlnJ467mah5sqcNT3BlbkFJrya9KAYOpa36w7jITzNhku1DAkzPQHruVfOlji9BFnofxKtLhIRHAFAnbQB-Xzfictk84jptarak8
