@@ -1,0 +1,2 @@
+Welcome to the status_server wiki!
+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
